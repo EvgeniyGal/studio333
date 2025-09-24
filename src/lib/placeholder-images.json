@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "classic-rose-bouquet",
+      "description": "A beautiful bouquet of classic red roses.",
+      "imageUrl": "https://images.unsplash.com/photo-1686968277547-3db58cd84c5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZWQlMjByb3Nlc3xlbnwwfHx8fDE3NTg3MzYzNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red roses"
+    },
+    {
+      "id": "spring-tulip-arrangement",
+      "description": "A vibrant arrangement of spring tulips.",
+      "imageUrl": "https://images.unsplash.com/photo-1456415333674-42b11b9f5b7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcHJpbmclMjB0dWxpcHN8ZW58MHx8fHwxNzU4NzM3ODI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spring tulips"
+    },
+    {
+      "id": "sunny-sunflower-bunch",
+      "description": "A cheerful bunch of sunny sunflowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1657550071303-ab3de460e241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx5ZWxsb3clMjBzdW5mbG93ZXJzfGVufDB8fHx8MTc1ODczNzgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow sunflowers"
+    },
+    {
+      "id": "elegant-lily-bouquet",
+      "description": "An elegant bouquet of white lilies.",
+      "imageUrl": "https://images.unsplash.com/photo-1501973931234-5ac2964cd94a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3aGl0ZSUyMGxpbGllc3xlbnwwfHx8fDE3NTg3Mzc4Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white lilies"
+    },
+    {
+      "id": "pastel-peony-mix",
+      "description": "A soft mix of pastel-colored peonies.",
+      "imageUrl": "https://images.unsplash.com/photo-1617330411212-b9764eca9913?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFzdGVsJTIwcGVvbmllc3xlbnwwfHx8fDE3NTg3Mzc4Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pastel peonies"
+    },
+    {
+      "id": "wildflower-meadow-bunch",
+      "description": "A rustic bunch of mixed wildflowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1687505327023-e9dfa1b114b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaXhlZCUyMHdpbGRmbG93ZXJzfGVufDB8fHx8MTc1ODczNzgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mixed wildflowers"
+    },
+    {
+      "id": "lavender-bliss",
+      "description": "A calming bouquet of fresh lavender.",
+      "imageUrl": "https://images.unsplash.com/photo-1656850792907-4ae061fbd94e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGxhdmVuZGVyfGVufDB8fHx8MTc1ODczNzgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh lavender"
+    },
+    {
+      "id": "orchid-elegance",
+      "description": "A single, elegant orchid plant.",
+      "imageUrl": "https://images.unsplash.com/photo-1708914249104-fc3d2d8d97bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aGl0ZSUyMG9yY2hpZHxlbnwwfHx8fDE3NTg3MzMwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white orchid"
+    }
+  ]
 }
